@@ -1,0 +1,14 @@
+# Dependency directories
+frontend/node_modules/
+
+# Maven build outputs and tools
+backend/target/
+backend/maven.zip
+backend/apache-maven-3.9.6/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
